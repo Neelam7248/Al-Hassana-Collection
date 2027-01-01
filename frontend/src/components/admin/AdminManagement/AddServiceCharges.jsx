@@ -4,7 +4,7 @@ import "./AddServiceCharges.css";
 import { getToken } from "../../../utils/auth";
 
 const backendURL = process.env.REACT_APP_API_BACKEND_URL || "http://localhost:5000";
-
+console.log("My first GitHub Pull Request");
 const AddServiceCharges = () => {
   const [city, setCity] = useState("");
   const [postalCode, setPostalCode] = useState("");
